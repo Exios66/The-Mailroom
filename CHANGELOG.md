@@ -6,6 +6,13 @@ All notable changes to The-Mailroom are documented here, following
 
 ## [Unreleased]
 
+### Security
+
+- **React desk dependencies updated past their published advisories.** `axios` 1.20.0 → 1.22.0
+  (with `follow-redirects` 1.16.3), `vite` 6.4.5 → 6.4.6, `react-router` and `react-router-dom`
+  7.18.3 → 7.18.7, `postcss-selector-parser` 7.1.7 → 7.2.1. `ui/package.json` and
+  `ui/package-lock.json` match the copies in Digital-Mailroom, where the same updates merged first.
+
 ### Changed
 
 - **Pin moved to the llm-mailroom #203 merge commit `4158150` (pipeline 0.9.3).** `bump_producer_pin.py`
